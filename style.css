@@ -1,0 +1,12 @@
+.nav-item a:hover{
+    background-color: aqua;
+    color: rgb(243, 9, 9);
+}
+.picture image{
+    width: 50px;
+    height: 30px;
+}
+.mainpicture{
+    width: 100%;
+
+}
